@@ -9,7 +9,7 @@
 name = "FRED Chartbook: US GDP"
 description = "Minimal chartbook rebuilt daily by GitHub Actions"
 maintainer = "Jeremy Bejarano"
-requires_chartbook = ">=0.4.0"
+requires_chartbook = ">=0.6.0"
 
 [dataframes.fred]
 name = "FRED GDP"
