@@ -65,7 +65,11 @@ jobs:
 
       - name: Build FRED chartbook (subexample 01)
         working-directory: github_actions/01_fred_chartbook
-        run: doit
+        # ChartBook 0.6 renders an untrusted folder with no queries run; a
+        # fresh runner trusts nothing, so trust this one first.
+        run: |
+          chartbook trust --render .
+          doit
 
       - name: Build Databento price page (subexample 02)
         working-directory: github_actions/02_databento_secret
